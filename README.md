@@ -21,7 +21,7 @@ CLI that detects your stack and writes a rules file for your AI coding assistant
 `JavaScript · CLI · npm`
 
 ### [RateMyEmployer](https://github.com/Kabi10/ratemyemployer)
-Anonymous workplace reviews, next to official employer penalties from Canada and BC.
+Anonymous workplace reviews, next to official employer penalties.
 `Next.js · TypeScript · Supabase · Vercel`
 
 ### [chorus](https://github.com/Kabi10/chorus)
