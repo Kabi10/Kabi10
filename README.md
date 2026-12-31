@@ -16,13 +16,13 @@ Developer with exposure across the stack, primarily building web and mobile apps
 
 ## Selected projects
 
-### [cursor-rules](https://github.com/Kabi10/cursor-rules) · ⭐ 20
-CLI that auto-detects your stack and generates a tailored `.cursorrules` file. Published to npm — `npx cursor-init`.
+### [cursor-compose](https://github.com/Kabi10/cursor-rules)
+CLI that detects your stack and writes a rules file for your AI coding assistant. Published to npm — `npx cursor-compose`.
 `JavaScript · CLI · npm`
 
 ### [RateMyEmployer](https://github.com/Kabi10/ratemyemployer)
-Employer-review platform with company insights, search, and a Supabase backend. My most actively developed web app.
-`Next.js 14 · TypeScript · Supabase · Vercel`
+Anonymous workplace reviews, next to official employer penalties from Canada and BC.
+`Next.js · TypeScript · Supabase · Vercel`
 
 ### [chorus](https://github.com/Kabi10/chorus)
 Send one prompt to every major AI in the browser and compare answers side by side — no API keys.
@@ -34,7 +34,7 @@ Full-stack e-commerce platform with product catalog, checkout (Stripe), and an a
 
 ## Open source
 
-- Merged fix to [hmislk/hmis](https://github.com/hmislk/hmis/pull/15030) (open-source Hospital Information Management System)
+- Five merged fixes to [hmislk/hmis](https://github.com/hmislk/hmis/pulls?q=is%3Apr+author%3AKabi10+is%3Amerged) (open-source Hospital Information Management System), three of them for security
 - Open contributions to [archestra-ai/archestra](https://github.com/archestra-ai/archestra), [highlight/highlight](https://github.com/highlight/highlight), [sindresorhus/fkill-cli](https://github.com/sindresorhus/fkill-cli), and [akosbalasko/yarle](https://github.com/akosbalasko/yarle)
 
 ## Also
